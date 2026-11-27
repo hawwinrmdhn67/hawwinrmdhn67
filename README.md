@@ -4,7 +4,7 @@
 
 Saya seorang mahasiswa Teknik Informatika dari **Politeknik Elektronika Negeri Surabaya**,  
 
-<img src="https://i.pinimg.com/originals/91/f2/d0/91f2d06aeaa58f5a9de6ca3dd5feb96c.gif" width="400" alt="Minjuu GIF"/>
+<img src="https://tenor.com/cs/view/newjeans-newjeans-bunny-newjeans-binky-bong-binky-bong-newjeans-light-stick-gif-27154283"/>
 
 ---
 
