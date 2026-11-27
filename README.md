@@ -4,8 +4,6 @@
 
 Saya seorang mahasiswa Teknik Informatika dari **Politeknik Elektronika Negeri Surabaya**,  
 
-<img src="https://media1.tenor.com/m/meZiCF6wF90AAAAd/newjeans-newjeans-bunny.gif"/>
-
 ---
 
 ## 📈 GitHub Stats
